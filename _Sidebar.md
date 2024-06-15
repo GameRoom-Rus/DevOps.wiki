@@ -1,7 +1,7 @@
 # My menu
 * [Home][home]
 
-[home]: https://github.com/myproject/wiki/Home
+[home]: https://github.com/GameRoom-Rus/DevOps/wiki/home
 
 - <details open>
   <summary><a href="https://github.com/GameRoom-Rus/DevOps/wiki/Instructions">Инструкции</a></summary>
