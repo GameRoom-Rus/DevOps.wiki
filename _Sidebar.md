@@ -1,3 +1,6 @@
+# My menu
+* [Home][home]
+
 - <details open>
   <summary><a href="https://github.com/GameRoom-Rus/DevOps/wiki/Instructions">Инструкции</a></summary>
 
