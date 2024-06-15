@@ -1,9 +1,7 @@
-# My menu
-1. * [Home][home]
-2. + <Research> [Research][Research] 
-     * [Research][Research]
-     * [Research][Research]
+- <details open>
+  <summary><a href="#">Инструкции</a></summary>
 
-   </Research>
-[home]: https://github.com/GameRoom-Rus/DevOps/wiki
-[Research]: https://github.com/GameRoom-Rus/DevOps/wiki/Research
+  + <details>
+    <summary><a href="../src/actions/">Ansible</a></summary>
+
+</details>
