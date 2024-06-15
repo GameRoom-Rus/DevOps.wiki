@@ -9,10 +9,12 @@ Welcome to the DevOps wiki!
 //Между details коллапсирующих элемнтов в коде нужно выдерживать растояние в одну строку
 + <details>//Открывает коллапс
     <summary>//Заголовок для коллапсирующих элемнтов
-       <a href="https://github.com/GameRoom-Rus/DevOps/wiki/Instructions">Инструкции</a> //Ссылка на страницу PAGE и ее название связанная с колапсом
+       //Ссылка на страницу PAGE и ее название связанная с колапсом
+       <a href="https://github.com/GameRoom-Rus/DevOps/wiki/Instructions">Инструкции</a> 
     </summary> 
   
-  + <a href="https://github.com/GameRoom-Rus/DevOps/wiki/Ansible">Ansible</a>//Ссылка на страницу PAGE и ее название  
+  //Ссылка на страницу PAGE и ее название
+  + <a href="https://github.com/GameRoom-Rus/DevOps/wiki/Ansible">Ansible</a>  
 </details>
 }}}
 * Добавить нужный блок соблюдая правила указанные в примере
