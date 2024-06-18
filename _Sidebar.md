@@ -3,6 +3,10 @@
 
 [home]: https://github.com/GameRoom-Rus/DevOps/wiki/home
 
+<details>
+    <summary><a href="https://github.com/GameRoom-Rus/DevOps/wiki/Terms-and-abbreviations">Термины и сокращения</a></summary>
+</details>
+
 + <details>
     <summary><a href="https://github.com/GameRoom-Rus/DevOps/wiki/Instructions">Инструкции</a></summary>
 
