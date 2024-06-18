@@ -6,5 +6,7 @@
 + <details>
     <summary><a href="https://github.com/GameRoom-Rus/DevOps/wiki/Instructions">Инструкции</a></summary>
 
+    <summary><a href="https://github.com/GameRoom-Rus/DevOps/wiki/Terms-and-abbreviations">Термины и сокращения</a></summary>
+
   + <a href="https://github.com/GameRoom-Rus/DevOps/wiki/Ansible">Ansible</a>
 </details>
