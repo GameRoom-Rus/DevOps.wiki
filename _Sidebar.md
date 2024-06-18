@@ -7,6 +7,7 @@
     <summary><a href="https://github.com/GameRoom-Rus/DevOps/wiki/gameholding.ru">gameholding.ru</a></summary>
 
   + <a href="https://github.com/GameRoom-Rus/DevOps/wiki/Business-objectives">Бизнес-задачи</a>
+  + <a href="https://github.com/GameRoom-Rus/DevOps/wiki/requirements-specification-001">ТЗ 001</a>
 </details>
 
 + <details>
