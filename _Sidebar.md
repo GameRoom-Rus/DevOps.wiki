@@ -5,6 +5,8 @@
 
 + <details>
     <summary><a href="https://github.com/GameRoom-Rus/DevOps/wiki/Business-objectives">Бизнес-задачи</a></summary>
+
+  + <a href="https://github.com/GameRoom-Rus/DevOps/wiki/gameholding.ru">gameholding.ru</a>
 </details>
 
 + <details>
